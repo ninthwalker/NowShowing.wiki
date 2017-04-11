@@ -19,7 +19,7 @@ docker run -d \
 -v "/path/to/local/server/config/location":"/config":rw \  
 ninthwalker/nowshowing  
 ```  
-###Optional Variables:  
+### Optional Variables:  
 Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD  
 `-e PLEX_TOKEN="hFHGh5G47KG32HGF"`  
 
