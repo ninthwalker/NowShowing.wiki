@@ -3,7 +3,7 @@
 ### Below is the syntax for starting the docker from command line.  
 #### If you do not understand the docker commands below I would suggest for you to go learn more about docker first.
 ##### The commands below are for reference. Replace the contents with your own variables.
-
+```
 docker run -d \  
 --name=nowshowing \  
 --net=bridgde \  
@@ -18,7 +18,7 @@ docker run -d \
 -p 6878:6878/tcp \  
 -v "/path/to/local/server/config/location":"/config":rw \  
 ninthwalker/nowshowing
-
+```
 Optional Variables:
 Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD  
 -e PLEX_TOKEN="hFHGh5G47KG32HGF" \    
