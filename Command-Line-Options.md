@@ -22,4 +22,4 @@ To send a test email and create a web page:
 `docker exec nowshowing combinedreport -t`  
 
 To send just a test email but with details:  
-`docker exec nowshowing combinedreport -d -t`
+`docker exec nowshowing emailreport -d -t`
