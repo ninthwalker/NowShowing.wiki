@@ -21,11 +21,11 @@ ninthwalker/nowshowing
 ```
 Optional Variables:
 Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD  
--e PLEX_TOKEN="hFHGh5G47KG32HGF" \    
+`-e PLEX_TOKEN="hFHGh5G47KG32HGF" \  `  
 
 Use PUID and GUID to change /config directory permissions
--e PUID="99" \  
--e PGID="100" 
+`-e PUID="99" \  `
+`-e PGID="100"  `
 
 You can now edit the `advanced.yaml` (and optionally `email_body.erb` & `web_email_body.erb`) with your own settings in your appdata dir. See `/config/advanced.yaml.example` or the Github Wiki for details.
 
