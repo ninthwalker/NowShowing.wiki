@@ -17,9 +17,9 @@ docker run -d \
 -e EMAIL_PASSWORD="secretP@ssw0rd!" \  
 -p 6878:6878/tcp \  
 -v "/path/to/local/server/config/location":"/config":rw \  
-ninthwalker/nowshowing
-```
-Optional Variables:
+ninthwalker/nowshowing  
+```  
+###Optional Variables:  
 Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD  
 `-e PLEX_TOKEN="hFHGh5G47KG32HGF"`  
 
