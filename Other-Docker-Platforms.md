@@ -21,7 +21,7 @@ docker run -d \
 ninthwalker/nowshowing  
 ```  
 
-##### **Option 2) docker-compose** using a docker-compose.yml file that looks something like this:
+#### **Option 2) docker-compose** using a docker-compose.yml file that looks something like this:
 docker-compose.yml:
 ```
 nowshowing:
@@ -46,7 +46,7 @@ nowshowing:
 ```
 Then run: ```docker-compose up -d```  
 
-##### **Option 3) docker run** command-line with variables specified in .env file:
+#### **Option 3) docker run** command-line with variables specified in .env file:
 nowshowing.env:
 ```
 bla
