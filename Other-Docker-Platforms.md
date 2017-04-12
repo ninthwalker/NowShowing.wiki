@@ -1,8 +1,10 @@
 ## Installation for other Generic Docker servers
 
-### Below is the syntax for starting the docker from command line.  
+### Below are the various ways to run NowShowing using docker on various platforms:  
 #### If you do not understand the docker commands below I would suggest for you to go learn more about docker first.
-##### The commands below are for reference. Replace the contents with your own variables.
+#### The commands below are for reference. Replace the contents with your own variables.
+
+##### **docker run** Command-line with all variables specified at run time:  
 ```
 docker run -d \  
 --name=nowshowing \  
@@ -19,13 +21,48 @@ docker run -d \
 -v "/path/to/local/server/config/location":"/config":rw \  
 ninthwalker/nowshowing  
 ```  
+
+##### **docker-compose** using a docker-compose.yml file that looks something like this:
+docker-compose.yml:
+```
+nowshowing:
+ image: ninthwalker/nowshowing
+ container_name: nowshowing
+ volumes:
+  - /opt/nowshowing:/config
+ ports:
+  - 6878:6789
+ environment:
+  - PUID=99
+  - PGID=100
+  - TZ=America/Los_Angeles
+  - PLEX_SERVER_IP=192.168.1.55
+  - PLEX_USERNAME=plexuser@gmail.com
+  - PLEX_PASSWORD=myPlexPassword
+  - SMTP_SERVER=smtp.gmail.com
+  - SMTP_PORT=587
+  - EMAIL_USERNAME=myemail@gmail.com
+  - EMAIL_PASSWORD=secretP@ssw0rd!
+ restart: always
+```
+Then run: ```docker-compose up -d```  
+
+##### **docker run** Command-line with variables specified in .env file:
+nowshowing.env:
+```
+bla
+bla
+bla
+```
+Then run: ```docker run -d --env-file=./nowshoing.env ninthwalker/nowshowing```  
+
 ### Optional Variables:  
-Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD  
+Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD
 `-e PLEX_TOKEN="hFHGh5G47KG32HGF"`  
 
 Use PUID and GUID to change /config directory permissions  
 `-e PUID="99"`  
-`-e PGID="100"`  
+`-e PGID="100"` 
 
 You can now edit the `advanced.yaml` (and optionally `email_body.erb` & `web_email_body.erb`) with your own settings in your appdata dir. See `/config/advanced.yaml.example` or the Github Wiki for details.
 
