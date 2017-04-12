@@ -58,11 +58,11 @@ Then run: `docker run -d --env-file=./nowshowing.env ninthwalker/nowshowing`  <b
 
 ### Optional Variables:  
 Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD  
-PLEX_TOKEN="hFHGh5G47KG32HGF"`  
+`PLEX_TOKEN="hFHGh5G47KG32HGF"`  
 
 Use PUID and GUID to change /config directory permissions  
-PUID="99"`  
-PGID="100"` 
+`PUID="99"`  
+`PGID="100"` 
 
 You can now edit the `advanced.yaml` (and optionally `email_body.erb` & `web_email_body.erb`) with your own settings in your appdata dir. See `/config/advanced.yaml.example` or the Github Wiki for details.
 
