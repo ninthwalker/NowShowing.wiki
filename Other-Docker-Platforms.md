@@ -1,7 +1,7 @@
 ## Installation for other Generic Docker servers
 
 ### Below are the various ways to run NowShowing using docker:  
-### If you do not understand the docker commands, I would suggest for you to learn a little about docker first. The commands below are for reference. Replace the contents with your own variables.  
+#### If you do not understand the docker commands, I would suggest for you to learn a little about docker first. The commands below are for reference. Replace the contents with your own variables.  
 <br>
 #### **docker run** Command-line with all variables specified at run time:  
 ```
