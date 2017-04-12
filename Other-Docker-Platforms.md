@@ -54,7 +54,14 @@ EMAIL_USERNAME=myemail@gmail.com
 EMAIL_PASSWORD=secretP@ssw0rd!
 TZ=America/Los_Angeles
 ```
-Then run: `docker run -d --env-file=./nowshowing.env ninthwalker/nowshowing`  <br>
+```
+Then run: `docker run -d \    
+--name=nowshowing \    
+--net=bridgde \  
+--env-file=nowshowing.env \  
+ninthwalker/nowshowing  
+```
+<br>
 
 ### Optional Variables:  
 Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD  
