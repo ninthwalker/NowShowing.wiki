@@ -3,7 +3,7 @@
 ### Below are the various ways to run NowShowing using docker:  
 ##### If you do not understand the docker commands, I would suggest for you to learn a little about docker first. The commands below are for reference. Replace the contents with your own variables.  <br> 
 
-#### **Option 1) docker run** command line with all variables specified at run time:  
+#### **Option 1) docker run** command-line with all variables specified at run time:  
 ```
 docker run -d \  
 --name=nowshowing \  
@@ -22,7 +22,6 @@ ninthwalker/nowshowing
 ```  
 
 #### **Option 2) docker-compose** using a docker-compose.yml file that looks something like this:
-docker-compose.yml:
 ```
 nowshowing:
  image: ninthwalker/nowshowing
@@ -46,8 +45,7 @@ nowshowing:
 ```
 Then run: ```docker-compose up -d```  
 
-#### **Option 3) docker run** command-line with variables specified in .env file:
-nowshowing.env:
+#### **Option 3) docker run** command-line with variables specified in .env file that look like this:
 ```
 bla
 bla
