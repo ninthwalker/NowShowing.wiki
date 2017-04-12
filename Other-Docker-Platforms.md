@@ -31,9 +31,6 @@ nowshowing:
  ports:
   - 6878:6789
  environment:
-  - PUID=99
-  - PGID=100
-  - TZ=America/Los_Angeles
   - PLEX_SERVER_IP=192.168.1.55
   - PLEX_USERNAME=plexuser@gmail.com
   - PLEX_PASSWORD=myPlexPassword
@@ -41,25 +38,31 @@ nowshowing:
   - SMTP_PORT=587
   - EMAIL_USERNAME=myemail@gmail.com
   - EMAIL_PASSWORD=secretP@ssw0rd!
+  - TZ=America/Los_Angeles
  restart: always
 ```
-Then run: ```docker-compose up -d```  
+Then run: `docker-compose up -d`  
 
 #### **Option 3) docker run** command-line with variables specified in .env file that look like this:
 ```
-bla
-bla
-bla
+PLEX_SERVER_IP=192.168.1.55
+PLEX_USERNAME=plexuser@gmail.com
+PLEX_PASSWORD=myPlexPassword
+SMTP_SERVER=smtp.gmail.com
+SMTP_PORT=587
+EMAIL_USERNAME=myemail@gmail.com
+EMAIL_PASSWORD=secretP@ssw0rd!
+TZ=America/Los_Angeles
 ```
-Then run: ```docker run -d --env-file=./nowshowing.env ninthwalker/nowshowing```  <br>
+Then run: `docker run -d --env-file=./nowshowing.env ninthwalker/nowshowing`  <br>
 
 ### Optional Variables:  
-Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD
-`-e PLEX_TOKEN="hFHGh5G47KG32HGF"`  
+Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD  
+PLEX_TOKEN="hFHGh5G47KG32HGF"`  
 
 Use PUID and GUID to change /config directory permissions  
-`-e PUID="99"`  
-`-e PGID="100"` 
+PUID="99"`  
+PGID="100"` 
 
 You can now edit the `advanced.yaml` (and optionally `email_body.erb` & `web_email_body.erb`) with your own settings in your appdata dir. See `/config/advanced.yaml.example` or the Github Wiki for details.
 
