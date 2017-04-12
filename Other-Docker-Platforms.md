@@ -3,7 +3,7 @@
 ### Below are the various ways to run NowShowing using docker:  
 ##### If you do not understand the docker commands, I would suggest for you to learn a little about docker first. The commands below are for reference. Replace the contents with your own variables.  <br> 
 
-#### **docker run** Command-line with all variables specified at run time:  
+#### **Option 1) docker run** command line with all variables specified at run time:  
 ```
 docker run -d \  
 --name=nowshowing \  
@@ -21,7 +21,7 @@ docker run -d \
 ninthwalker/nowshowing  
 ```  
 
-##### **docker-compose** using a docker-compose.yml file that looks something like this:
+##### **Option 2) docker-compose** using a docker-compose.yml file that looks something like this:
 docker-compose.yml:
 ```
 nowshowing:
@@ -46,14 +46,14 @@ nowshowing:
 ```
 Then run: ```docker-compose up -d```  
 
-##### **docker run** Command-line with variables specified in .env file:
+##### **Option 3) docker run** command-line with variables specified in .env file:
 nowshowing.env:
 ```
 bla
 bla
 bla
 ```
-Then run: ```docker run -d --env-file=./nowshoing.env ninthwalker/nowshowing```  
+Then run: ```docker run -d --env-file=./nowshowing.env ninthwalker/nowshowing```  <br>
 
 ### Optional Variables:  
 Use PLEX_TOKEN instead of PLEX_USERNAME and PLEX_PASSWORD
