@@ -43,7 +43,7 @@ nowshowing:
 ```
 Then run: `docker-compose up -d`  
 
-#### **Option 3) docker run** command-line with variables specified in .env file that look like this:
+#### **Option 3) docker run** command-line with variables specified in .env file that looks like this:
 ```
 PLEX_SERVER_IP=192.168.1.55
 PLEX_USERNAME=plexuser@gmail.com
@@ -54,8 +54,9 @@ EMAIL_USERNAME=myemail@gmail.com
 EMAIL_PASSWORD=secretP@ssw0rd!
 TZ=America/Los_Angeles
 ```
+Then run: 
 ```
-Then run: `docker run -d \    
+docker run -d \    
 --name=nowshowing \    
 --net=bridgde \  
 --env-file=nowshowing.env \  
