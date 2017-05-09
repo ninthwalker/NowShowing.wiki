@@ -8,13 +8,13 @@ email username: batman@gmail.com
 ```
 If it still isn't working you may need to also enable one of the following:  
  
-**Enable less secure apps.  **
+**Enable less secure apps.**  
 https://support.google.com/accounts/answer/6010255?hl=en  
 
-**If using 2FA, create an app password. ** 
+**If using 2FA, create an app password.**  
 https://support.google.com/accounts/answer/185833?hl=en  
 
-**If new location, may need to allow access.  **
+**If new location, may need to allow access.**  
 https://accounts.google.com/b/0/DisplayUnlockCaptcha  
 
   
