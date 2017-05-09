@@ -15,7 +15,7 @@ Selecting dev will install the latest development version of NowShowing.
 ![alt text](http://i.imgur.com/fNOKcMP.png "unRAID CA Install Step 04")
 
 #### Step 4a: Advanced Section - Optional
-Optional - Enter in Plex Token instead of using sername/password  
+Optional - Enter in Plex Token instead of using username/password  
 Optional - Modify the UID/GID
 ![alt text](http://i.imgur.com/Q4cP3WC.png "unRAID CA Install Step 04a")
 
