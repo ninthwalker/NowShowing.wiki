@@ -29,17 +29,17 @@ By default, the advanced config file is located in `/config/advanced.yaml`.  If 
 `language` - Same as in the email section above. Optional
 
 ###### plex
-`plex_user_emails` - To be used in conjuntion with the recipients and recipients_email options below to customize who the emails go to. 'yes' will send to plex users emails. 'no' will **NOT** send to plex user emails and only send to emails and users in the recipients fields below.
+`plex_user_emails` - To be used in conjuntion with the recipients and recipients_email options below to customize who the emails go to. 'yes' will send to plex users emails. 'no' will **NOT** send to plex user emails and only send to emails and users in the recipients fields below. **NOTE:** If this is set to 'no', at least one email address in the recipients_email field.
 
 ###### mail
 `from` - Display name of the sender. Required.
 
 `subject` - Subject of the email. Note that the script will automatically add a date to the end of the subject.  Required.
 
-`recipients_email` - Enter additional emails to send to, besides your Plex friends. Format is ['bob@example.com', 'sally@example.com']   Optional.
+`recipients_email` - Enter additional emails to send to, besides your Plex friends. Format is ['bob@example.com', 'sally@example.com']  Optional, except when 'plex_user_emails' is set to 'no'. Then at least one email address is required here.
 
-`recipients` - Plex usernames of any Plex friends to be notified. Used if the 'plex_user_emails' is set to 'no'. Optional    
-['PLEX_USER'] is yourself. Format is ['PLEX_USER', 'myFriend1', 'myFriend2']
+`recipients` - Plex usernames of any Plex friends to be notified. Used if the 'plex_user_emails' is set to 'no'. Optional.    
+Format is ['myFriend1', 'myFriend2']
 
 ##### report
 `interval` - Number of days to search back on for reporting. Valid numbers are 1 to 7.
