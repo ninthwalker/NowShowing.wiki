@@ -1,4 +1,4 @@
-###Gmail is not working:
+### Gmail is not working:
 
 First make sure the below settings are correct:
 Smtp server: smtp.gmail.com
@@ -6,11 +6,11 @@ port: 587
 email username: batman@gmail.com
 
 If it still isn't working you may need to also enable one of the following:  
-Enable less secure apps. See https://support.google.com/accounts/answer/6010255?hl=en
-If using 2FA, create an app password. See https://support.google.com/accounts/answer/185833?hl=en
-If new location, may need to allow access. See: https://accounts.google.com/b/0/DisplayUnlockCaptcha
+Enable less secure apps. See https://support.google.com/accounts/answer/6010255?hl=en  
+If using 2FA, create an app password. See https://support.google.com/accounts/answer/185833?hl=en  
+If new location, may need to allow access. See: https://accounts.google.com/b/0/DisplayUnlockCaptcha  
 
 
-###I receive an error in the console about 'for each, nil'  
+### I receive an error in the console about 'for each, nil'  
   
-This can happen if you have an empty Library in Plex. Please delete any libraries that do not have any content.
+This can happen if you have an empty Library in Plex. Please delete any libraries that do not have any content.  
