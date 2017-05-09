@@ -10,9 +10,9 @@ command line syntax: `nowshowing [report type] [options]`
 `webreport` For only web  
 
 ##### Options:
-`-n, --no-plex-email` - Do not send emails to Plex friends.  Can be used with the `recipients_email` and `recipients` config file option to customize email recipients.
-
-`-t, --test-email` - Send email only to the Plex owner (ie yourself).  For testing purposes
+`-n, --no-plex-email` - Do not send emails to Plex friends.  Can be used with the `recipients_email` and `recipients` config file option to customize email recipients. **NOTE:** if this option is used, at least one email address must be specified in the recipients_email field.
+ 
+`-t, --test-email` - Send email only to the Plex owner (ie yourself). For testing purposes
 
 `-d, --detailed-email` - Send more details in the email, such as movie ratings, actors, etc
 
