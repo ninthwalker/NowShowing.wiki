@@ -1,4 +1,11 @@
-### Gmail is not working:
+### Email providers that are known to work:
+
+Gmail.com  
+Zoho.com  
+Mail.com  
+  
+  
+### If Gmail is not working:
 
 First make sure the below settings are correct:
 ```  
