@@ -25,7 +25,7 @@ https://support.google.com/accounts/answer/185833?hl=en
 https://accounts.google.com/b/0/DisplayUnlockCaptcha  
 
   
-### I receive an error in the console about 'for each, nil'  
+### I receive an error in the console about 'for each, nil' or 'undefined method'  
   
   
 This can happen if you have an empty Library in Plex. Please delete any libraries that do not have any content.  
