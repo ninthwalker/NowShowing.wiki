@@ -3,7 +3,9 @@
 Gmail.com  
 Zoho.com  
 Mail.com  
-  
+
+### Email providers that DO NOT work:
+Office 365
   
 ### If Gmail is not working:
 
