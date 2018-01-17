@@ -35,5 +35,7 @@ This can happen if you have an empty Library in Plex. Please delete any librarie
 ### The nowshowing.log will be overwritten on each run of the report if it is 50Mb or greater.
 
 If you are experiencing issues and enable verbose logging, please save this log separately before it gets overwritten.
-  
 
+### TVDB/TMDB Errors:
+
+If there is an issue with retrieving metadata from the TVDB or TMDB API's, the program will try 3x per episode/movie and then skip and continue on.
