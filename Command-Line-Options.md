@@ -16,7 +16,7 @@ command line syntax: `nowshowing [report type] [options]`
 
 `-d, --detailed-email` - Send more details in the email, such as movie ratings, actors, etc
 
-`-v --verbose` - For advanced logging and troubleshooting  
+`-v --verbose` - For advanced logging and troubleshooting. Can add additional v's for more logging. ie: -vvv  
 
 #### Examples:  
 
