@@ -31,3 +31,9 @@ https://accounts.google.com/b/0/DisplayUnlockCaptcha
   
   
 This can happen if you have an empty Library in Plex. Please delete any libraries that do not have any content.  
+
+### The nowshowing.log will be overwritten on each run of the report if it is 50Mb or greater.
+
+If you are experiencing issues and enable verbose logging, please save this log separately before it gets overwritten.
+  
+
