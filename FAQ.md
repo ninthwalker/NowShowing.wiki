@@ -6,6 +6,7 @@ Mail.com
 
 ### Email providers that DO NOT work:
 Office 365
+Outlook.com
   
 ### If Gmail is not working:
 
