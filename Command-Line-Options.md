@@ -7,10 +7,11 @@ command line syntax: `nowshowing [report type] [options]`
 ##### Report Types
 `combinedreport` For Both email and web  
 `emailreport` For only email  
-`webreport` For only web  
+`webreport` For only web
+`announcementreport` For Announcement Email   
 
 ##### Options:
-`-n, --no-plex-email` - Do not send emails to Plex friends.  Can be used with the `recipients_email` and `recipients` config file option to customize email recipients. **NOTE:** if this option is used, at least one email address must be specified in the recipients_email field.
+`-n, --no-plex-email` - Do not send emails to Plex friends.  Can be used with the `recipients_email` and `recipients` config file option to customize email recipients.
  
 `-t, --test-email` - Send email only to the Plex owner (ie yourself). For testing purposes
 
@@ -25,3 +26,6 @@ To send a test email and create a web page:
 
 To send just a test email but with details:  
 `docker exec nowshowing emailreport -d -t`
+
+To send a test Announcement Email:
+`docker exec nowshowing announcementreport -t`
