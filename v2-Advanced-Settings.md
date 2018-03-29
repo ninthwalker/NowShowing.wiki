@@ -1,6 +1,6 @@
 Modify the below settings for advanced features and options
 
-## Advanced Config
+## v2 Advanced Config
 
 In NowShowing v2, all settings are done via the Web Interface.  
 The settings are written to `/cfg/advanced.yaml`. You can view or modify this file if needed for troubleshooting purposes.  
