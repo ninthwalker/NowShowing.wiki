@@ -1,5 +1,3 @@
-# Advanced Settings v2
-
 Modify the below settings for advanced features and options
 
 ## Advanced Config
