@@ -1,6 +1,6 @@
-# Welcome to the NowShowing wiki  
+# Welcome to the NowShowing v2 wiki  
 
-### Click a link on the right for help with the NowShowing Docker  
+### Click a link on the right for help with the NowShowing v2 Docker  
 
 <br>
 
