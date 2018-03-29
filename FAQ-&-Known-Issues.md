@@ -2,10 +2,10 @@
 
 Gmail.com  
 InMotionHosting Hosting Account Email  
-* Must use your SSL SMTP address (eg: server##.inmotionhosting.com)  
+- Must use your SSL SMTP address (eg: server##.inmotionhosting.com)  
 Mail.com  
 NameCheap Hosting Account Email  
-* Must use your CPANEL server name as your SSL SMTP address (eg: server##.web-hosting.com)
+- Must use your CPANEL server name as your SSL SMTP address (eg: server##.web-hosting.com)
 Zoho.com  
 
 ### Email providers that DO NOT work:
