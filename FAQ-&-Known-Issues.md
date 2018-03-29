@@ -1,9 +1,9 @@
 ### NowShowing v2 Email providers that are known to work:
 
 * Gmail, Mail.com, Office 365, Outlook/Live, Yahoo, Zoho.com
-* InMotionHosting Hosting Account Email:
+* InMotionHosting Hosting Account Email:  
 ... Must use your SSL SMTP address (ie: server##.inmotionhosting.com)  
-* NameCheap Hosting Account Email:
+* NameCheap Hosting Account Email:  
 ... Must use your CPANEL server name as your SSL SMTP address (ie: server##.web-hosting.com)
 * Other SMTP Providers should work as well. Let us know if one does not.
 
