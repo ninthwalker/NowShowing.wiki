@@ -1,16 +1,14 @@
-### Email providers that are known to work:
+### NowShowing v2 Email providers that are known to work:
 
-Gmail.com  
-InMotionHosting Hosting Account Email  
-... Must use your SSL SMTP address (eg: server##.inmotionhosting.com)  
-Mail.com  
-NameCheap Hosting Account Email  
-... Must use your CPANEL server name as your SSL SMTP address (eg: server##.web-hosting.com)
-Zoho.com  
+* Gmail, Mail.com, Office 365, Outlook/Live, Yahoo, Zoho.com
+* InMotionHosting Hosting Account Email:
+... Must use your SSL SMTP address (ie: server##.inmotionhosting.com)  
+* NameCheap Hosting Account Email:
+... Must use your CPANEL server name as your SSL SMTP address (ie: server##.web-hosting.com)
+* Other SMTP Providers should work as well. Let us know if one does not.
 
 ### Email providers that DO NOT work:
-Office 365  
-Outlook.com  
+? 
   
 ### If Gmail is not working:
 
@@ -35,7 +33,7 @@ https://accounts.google.com/b/0/DisplayUnlockCaptcha
 ### I receive an error in the console about 'for each, nil' or 'undefined method'  
   
   
-This can happen if you have an empty Library in Plex. Please delete any libraries that do not have any content.  
+This can happen if you have an empty Library in Plex. Please use the 'Libraries To Skip' to exclude that Library or delete it if not needed.  
 
 ### The nowshowing.log will be overwritten on each run of the report if it is 50Mb or greater.
 
