@@ -1,14 +1,16 @@
 ### Email providers that are known to work:
 
 Gmail.com  
-InMotionHosting Hosting Account Email (must use server##.inmotionhosting.com as your SMTP address)  
+InMotionHosting Hosting Account Email  
+* Must use your SSL SMTP address (eg: server##.inmotionhosting.com)  
 Mail.com  
-NameCheap Hosting Account Email (must use your CPANEL <eg: servername server##.web-hosting.com> as your SMTP address)
+NameCheap Hosting Account Email  
+* Must use your CPANEL server name as your SSL SMTP address (eg: server##.web-hosting.com)
 Zoho.com  
 
 ### Email providers that DO NOT work:
 Office 365  
-Outlook.com
+Outlook.com  
   
 ### If Gmail is not working:
 
