@@ -7,7 +7,7 @@ command line syntax: `nowshowing [report type] [options]`
 ##### Report Types
 `combinedreport` For Both email and web  
 `emailreport` For only email  
-`webreport` For only web
+`webreport` For only web  
 `announcementreport` For Announcement Email   
 
 ##### Options:
