@@ -41,4 +41,4 @@ If you are experiencing issues and enable verbose logging, please save this log 
 
 ### TVDB/TMDB Errors:
 
-If there is an issue with retrieving metadata from the TVDB or TMDB API's, the program will try 3x per episode/movie and then skip and continue on.
+If there is an issue with retrieving metadata from the TVDB or TMDB API's, the program will try 3x per episode/movie and then skip and continue on. The TVDB these days has specifically been having API issues, so if that is failing in the logs try again later.
