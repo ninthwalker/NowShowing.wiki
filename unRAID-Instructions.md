@@ -1,4 +1,7 @@
 ## Installation on unRAID
+
+NOTE: Screenshots need updating for v2, but you get the idea..
+
 ### Preferred Method: Community Applications
 #### Step 1: Click on Apps & type in "NowShowing"
 ![alt text](http://i.imgur.com/g6SOvdC.png "unRAID CA Install Step 01")
