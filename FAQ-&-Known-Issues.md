@@ -29,6 +29,10 @@ https://support.google.com/accounts/answer/185833?hl=en
 **If new location, may need to allow access.**  
 https://accounts.google.com/b/0/DisplayUnlockCaptcha  
 
+### HAMA Anime Agent
+
+There is a known issue that reports will fail if you use the HAMA Anime agent.  
+We are looking into making this work at some point in the future.  
   
 ### I receive an error in the console about 'for each, nil' or 'undefined method'  
   
