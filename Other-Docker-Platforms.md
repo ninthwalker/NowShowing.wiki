@@ -51,5 +51,6 @@ Use PUID and GUID to change /config directory permissions:
 You can now login to the admin page at http://hostIP:hostPort/admin.  
 If this is your first time a Setup Wizard will guide you through the basic settings and you can login for advanced settings afterwards.
 
-By default, the email will be sent out every Friday at 10:30am, and the web report will be generated once a day at 11:30pm local time. To change the schedules, enter in your own cron time on the Report Tab in the Web Interface.  
+By default, the email will be sent out every Friday at 10:30am, and the web report will be generated once a day at 11:30pm local time. To change the schedules, enter in your own cron time on the Report Tab in the Web Interface.
+
 See this page for help creating a time/date in cron: https://crontab.guru/
