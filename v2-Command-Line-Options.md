@@ -27,5 +27,5 @@ To send a test email and create a web page:
 To send just a test email but with details:  
 `docker exec nowshowing emailreport -d -t`
 
-To send a test Announcement Email:
+To send a test Announcement Email:  
 `docker exec nowshowing announcementreport -t`
