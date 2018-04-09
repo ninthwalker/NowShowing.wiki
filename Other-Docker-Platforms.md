@@ -6,7 +6,7 @@
 #### **Option 1) docker run** command-line with all variables specified at run time:  
 ```
 docker run -d \  
---name=nowshowing \  
+--name=NowShowingv2 \  
 --net=bridgde \  
 -e TZ="America/Los_Angeles" \    
 -p 6878:6878/tcp \  
@@ -18,11 +18,11 @@ ninthwalker/nowshowing:v2
 ```
 nowshowing:
  image: ninthwalker/nowshowing:v2
- container_name: nowshowing
+ container_name: NowShowingv2
  volumes:
   - /opt/nowshowing:/config
  ports:
-  - 6878:6789
+  - 6878:6878
  environment:
   - TZ=America/Los_Angeles
  restart: always
@@ -36,8 +36,8 @@ TZ=America/Los_Angeles
 Then run: 
 ```
 docker run -d \    
---name=nowshowing \    
---net=bridgde \  
+--name=NowShowingv2 \    
+--net=bridge \  
 --env-file=nowshowing.env \  
 ninthwalker/nowshowing:v2  
 ```
