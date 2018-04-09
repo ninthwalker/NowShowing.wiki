@@ -38,6 +38,7 @@ Then run:
 docker run -d \    
 --name=NowShowingv2 \    
 --net=bridge \  
+-p 6878:6878/tcp \  
 --env-file=nowshowing.env \  
 ninthwalker/nowshowing:v2  
 ```
