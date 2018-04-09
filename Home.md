@@ -4,4 +4,4 @@
 
 <br>
 
-![](https://raw.githubusercontent.com/ninthwalker/NowShowing/master/images/nowshowing-iconx100.png)
+![](https://raw.githubusercontent.com/ninthwalker/NowShowing/v2/images/ns_v2_title.png)
