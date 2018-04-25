@@ -49,7 +49,7 @@ Use PUID and GUID to change /config directory permissions:
 `PUID="99"`  
 `PGID="100"`
 
-To enable Fail2ban support add the following to your docker run command:
+To enable Fail2ban support add the following to your docker run command:  
 `--cap-add=NET_ADMIN`
 
 You can now login to the admin page at http://hostIP:hostPort/admin.  
