@@ -46,8 +46,8 @@ ninthwalker/nowshowing:v2
 
 ### Optional Variables:    
 Use PUID and GUID to change /config directory permissions:  
-`PUID="99"`  
-`PGID="100"`
+`-e PUID="99"`  
+`-e PGID="100"`
 
 To enable Fail2ban support add the following to your docker run command:  
 `--cap-add=NET_ADMIN`
