@@ -8,7 +8,8 @@
 * Other SMTP Providers should work as well. Let us know if one does not.
 
 ### Email providers that DO NOT work:
-? 
+
+Non-SSL Providers currently are not supported
   
 ### If Gmail is not working:
 
