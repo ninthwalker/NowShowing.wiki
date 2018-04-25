@@ -8,7 +8,7 @@ Click here to see details about the initial setup.
 
 ### Click a link below to jump to the corresponding Admin site section:  
 
-## Links coming soon ..
+#### Links coming soon ..
 
 * Welcome  
 * SMTP  
