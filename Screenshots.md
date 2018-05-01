@@ -10,5 +10,10 @@
 ### Email:  
 ![alt tag](http://i.imgur.com/35IddDh.png)
 
-### Optional Statistics::
-![alt tag](https://raw.githubusercontent.com/ninthwalker/NowShowing/v2/images/ns_v2_stats.png)
+### Optional Statistics:  
+
+#### Table Layout:
+![alt tag](https://raw.githubusercontent.com/ninthwalker/NowShowing/v2/images/stats-web-table.png)  
+
+#### Grid Layout:
+![alt tag](https://raw.githubusercontent.com/ninthwalker/NowShowing/v2/images/stats-web-grid.png)
