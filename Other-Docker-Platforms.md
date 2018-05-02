@@ -1,6 +1,7 @@
 ## Installation for other Generic Docker servers
 
-### Below are the various ways to run NowShowing v2 using docker:  
+### Below are the various ways to run NowShowing v2 using docker:
+#### All commands should work in windows or linux variants of docker.
 ##### If you do not understand the docker commands, I would suggest for you to learn a little about docker first. The commands below are for reference. Replace the contents with your own variables.  <br> 
 
 #### **Option 1) docker run** command-line with all variables specified at run time:  
