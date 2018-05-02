@@ -30,6 +30,12 @@ https://support.google.com/accounts/answer/185833?hl=en
 **If new location, may need to allow access.**  
 https://accounts.google.com/b/0/DisplayUnlockCaptcha  
 
+### Docker for Windows
+
+There is a known issue with restart policies in Docker for Windows.  
+Volumes will not correctly remap with an auto-restart policy. 
+You must manually start or issue a 'Docker restart NowShowingv2' after a reboot.
+
 ### HAMA Anime Agent
 
 There is a known issue that reports will fail if you use the HAMA Anime agent.  
