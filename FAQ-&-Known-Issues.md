@@ -5,7 +5,7 @@
 ... Must use your SSL SMTP address (ie: server##.inmotionhosting.com)  
 * NameCheap Hosting Account Email:  
 ... Must use your CPANEL server name as your SSL SMTP address (ie: server##.web-hosting.com)
-* Other SMTP Providers should work as well. Let us know if one does not.
+* Other SSL/TLS SMTP Providers should work as well. Let us know if one does not.
 
 ### Email providers that DO NOT work:
 
